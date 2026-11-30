@@ -1,2 +1,3 @@
 
 1 QQQF = 2.42 NASD
+200 NASD = 82.6 QQQF
