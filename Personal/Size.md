@@ -81,17 +81,12 @@ SCARPA Phantom 6000 - на носок Lorpen р. EU47
   
 
 Rab 7000 - лучше размер M
-
 Sivera СМАГА - лучше размер L (50)
 
-  
-
 Marmot gloves Size L
-
 VERTIKAL glooves size L
-
+Перчатки Сплав размер 9
   
-
 Брюки Simond ALPI размер RU48 (M-L)
 
 ---------
@@ -107,7 +102,6 @@ VERTIKAL glooves size L
   
 
 Длина руки 65
-
 Ладонь 22 обхват, длина от запястья до кончика среднего пальца 20
 
 ---------
